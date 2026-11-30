@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero-en.svg" width="100%" alt="The second contact card behind a car-window QR code">
+  <img src="./assets/readme/hero-en.png" width="100%" alt="The second contact card behind a car-window QR code">
 </p>
 
 # qrlink2
