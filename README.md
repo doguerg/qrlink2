@@ -1,1 +1,30 @@
-PHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iLi9SRUFETUUudHIubWQiPlTDvHJrw6dlPC9hPiDCtyA8Yj5FbmdsaXNoPC9iPgo8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj4KICA8aW1nIHNyYz0iLi9hc3NldHMvcmVhZG1lL2hlcm8tZW4uc3ZnIiB3aWR0aD0iMTAwJSIgYWx0PSJUaGUgc2Vjb25kIGNvbnRhY3QgY2FyZCBiZWhpbmQgYSBjYXItd2luZG93IFFSIGNvZGUiPgo8L3A+CgojIHFybGluazIKClRoZSBzaW5nbGUgcGFnZSBiZWhpbmQgdGhlIFFSIGNvZGUgb24gdGhlIHNlY29uZCBjYXIncyB3aW5kb3csIHRoZSBzZWNvbmQgY2FyZC4gQSBzZXBhcmF0ZSBjb3B5IG9mCnRoZSBzYW1lIHBhZ2U6IGEgZGlmZmVyZW50IG51bWJlciwgYSBkaWZmZXJlbnQgY2FyZCBpZCwgdGhlIHNhbWUgZGFzaGJvYXJkLgoKIyMgV2hhdCBpcyBvbiBpdAoKfCBFbGVtZW50IHwgQmVoYXZpb3VyIHwKfCA6LS0tIHwgOi0tLSB8CnwgUGhvbmUgYnV0dG9uIHwgYHRlbDpgIGxpbmssIGRpYWxzIGRpcmVjdGx5IG9uIG1vYmlsZSB8CnwgV2hhdHNBcHAgYnV0dG9uIHwgYHdhLm1lYCBsaW5rLCB0aGUgcGxhdGUgdGV4dCBjb21lcyBwcmUtZmlsbGVkIHwKfCBPcGVuIHBpbmcgfCBgZGFzaC5kb2d1Lmdlbi50ci9hcGkvcXItc2Nhbj9jYXJkPXBlcmlgLCBhIHNpbGVudCBUZWxlZ3JhbSBub3RpZmljYXRpb24gfAoKIyMgU3RydWN0dXJlCgpBIHNpbmdsZSBmaWxlOiBgaW5kZXguaHRtbGAsIHRoZSBzYW1lIGxheW91dCBhcyBgcXJsaW5rYC4gSXQgaXMgYSBzZXBhcmF0ZSByZXBvc2l0b3J5IGJlY2F1c2UgdGhlCnR3byBjYXJkcyBjaGFuZ2UgbnVtYmVyIGFuZCBkYXNoYm9hcmQgaWQgaW5kZXBlbmRlbnRseS4KCiMjIE5vdGVzCgotIFRoZSBgY2FyZD1wZXJpYCBwYXJhbWV0ZXIgbWFrZXMgdGhlIGRhc2hib2FyZCBjb3VudCB0aGlzIGNhcmQgb24gaXRzIG93bi4KLSBQaW5nIGVycm9ycyBhcmUgc3dhbGxvd2VkOyB0aGUgcGFnZSBvcGVucyBldmVuIHdoZW4gdGhlIGRhc2hib2FyZCBpcyBkb3duLgo=
+<p align="center">
+  <a href="./README.tr.md">Türkçe</a> · <b>English</b>
+</p>
+
+<p align="center">
+  <img src="./assets/readme/hero-en.svg" width="100%" alt="The second contact card behind a car-window QR code">
+</p>
+
+# qrlink2
+
+The single page behind the QR code on the second car's window, the second card. A separate copy of
+the same page: a different number, a different card id, the same dashboard.
+
+## What is on it
+
+| Element | Behaviour |
+| :--- | :--- |
+| Phone button | `tel:` link, dials directly on mobile |
+| WhatsApp button | `wa.me` link, the plate text comes pre-filled |
+| Open ping | `dash.dogu.gen.tr/api/qr-scan?card=peri`, a silent Telegram notification |
+
+## Structure
+
+A single file: `index.html`, the same layout as `qrlink`. It is a separate repository because the
+two cards change number and dashboard id independently.
+
+## Notes
+
+- The `card=peri` parameter makes the dashboard count this card on its own.
+- Ping errors are swallowed; the page opens even when the dashboard is down.

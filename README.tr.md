@@ -1,1 +1,28 @@
-PHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iLi9SRUFETUUubWQiPkVuZ2xpc2g8L2E+IMK3IDxiPlTDvHJrw6dlPC9iPgo8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj4KICA8aW1nIHNyYz0iLi9hc3NldHMvcmVhZG1lL2hlcm8tdHIuc3ZnIiB3aWR0aD0iMTAwJSIgYWx0PSJBcmHDpyBjYW3EsW5kYWtpIFFSIGtvZHVuIGHDp3TEscSfxLEgc3RhdGlrIGlsZXRpxZ9pbSBzYXlmYXPEsSwgaWtpbmNpIGthcnQiPgo8L3A+CgojIHFybGluazIKCkFyYWPEsW4gY2FtxLFuZGFraSBRUiBrb2R1biBhw6d0xLHEn8SxIHRlayBzYXlmYSwgaWtpbmNpIGthcnQuIEF5bsSxIHNheWZhbsSxbiBheXLEsSBrb3B5YXPEsTogZmFya2zEsSBudW1hcmEsIGZhcmtsxLEga2FydCBraW1sacSfaSwgYXluxLEgcGFuZWwuCgojIyBOZSB2YXIKCnwgw5bEn2UgfCBEYXZyYW7EscWfIHwKfCA6LS0tIHwgOi0tLSB8CnwgVGVsZWZvbiBkw7zEn21lc2kgfCBgdGVsOmAgYmHEn2xhbnTEsXPEsSwgbW9iaWxkZSBkb8SfcnVkYW4gYXJhbWEgfAp8IFdoYXRzQXBwIGTDvMSfbWVzaSB8IGB3YS5tZWAgYmHEn2xhbnTEsXPEsSwgcGxha2EgbWV0bmkgaGF6xLFyIGdlbGlyIHwKfCBBw6fEsWzEscWfIHBpbmdpIHwgYGRhc2guZG9ndS5nZW4udHIvYXBpL3FyLXNjYW4/Y2FyZD1wZXJpYCDigJQgc2Vzc2l6IFRlbGVncmFtIGJpbGRpcmltaSB8CgojIyBZYXDEsQoKVGVrIGRvc3lhOiBgaW5kZXguaHRtbGAsIGBxcmxpbmtgIGlsZSBheW7EsSBkw7x6ZW4uIEF5csSxIHJlcG8gdHV0dWx1eW9yIMOnw7xua8O8IGlraSBrYXJ0xLFuIG51bWFyYXPEsSB2ZSBwYW5lbCBraW1sacSfaSBiYcSfxLFtc8SxeiBkZcSfacWfaXlvci4KCiMjIE5vdGxhcgoKLSBgY2FyZD1wZXJpYCBwYXJhbWV0cmVzaSBwYW5lbGRlIGJ1IGthcnTEsSBheXLEsSBzYXlhci4KLSBQaW5nIGhhdGFzxLEgeXV0dWx1ciwgcGFuZWwga2FwYWzEsXlrZW4gZGUgc2F5ZmEgYcOnxLFsxLFyLgo=
+<p align="center">
+  <a href="./README.md">English</a> · <b>Türkçe</b>
+</p>
+
+<p align="center">
+  <img src="./assets/readme/hero-tr.svg" width="100%" alt="Araç camındaki QR kodun açtığı statik iletişim sayfası, ikinci kart">
+</p>
+
+# qrlink2
+
+Aracın camındaki QR kodun açtığı tek sayfa, ikinci kart. Aynı sayfanın ayrı kopyası: farklı numara, farklı kart kimliği, aynı panel.
+
+## Ne var
+
+| Öğe | Davranış |
+| :--- | :--- |
+| Telefon düğmesi | `tel:` bağlantısı, mobilde doğrudan arama |
+| WhatsApp düğmesi | `wa.me` bağlantısı, plaka metni hazır gelir |
+| Açılış pingi | `dash.dogu.gen.tr/api/qr-scan?card=peri` — sessiz Telegram bildirimi |
+
+## Yapı
+
+Tek dosya: `index.html`, `qrlink` ile aynı düzen. Ayrı repo tutuluyor çünkü iki kartın numarası ve panel kimliği bağımsız değişiyor.
+
+## Notlar
+
+- `card=peri` parametresi panelde bu kartı ayrı sayar.
+- Ping hatası yutulur, panel kapalıyken de sayfa açılır.
